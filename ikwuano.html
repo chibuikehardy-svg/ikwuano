@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to the Official Website of Ikwuano LGA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: inline-flex;
+        animation: marquee 40s linear infinite;
+      }
+      .ticker-wrapper {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="font-sans">
+    <!-- Top Bar with News Ticker -->
+    <div class="bg-green-700 text-white py-2 ticker-wrapper">
+      <div class="animate-marquee whitespace-nowrap text-sm">
+        <div class="inline-flex items-center space-x-8 px-4">
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span
+              >Chief Osinachi Ojuu Commissions First Mtn Office In Nkporo</span
+            >
+            <span class="text-green-300">Dec 25, 2025 09:56 |</span>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span
+              >Hon Osinachi .H. Nwaka Commissions First Mtn Office In Nkporo</span
+            >
+            <span class="text-green-300">Dec 25, 2025 09:56 |</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img src="images/abia-logo-removebg-preview.png" alt="" />
+              </div>
+              <div class="leading-tight">
+                <p
+                  class="text-[12px] font-bold text-gray-800 uppercase leading-none mb-1"
+                >
+                  Abia State
+                </p>
+                <p class="text-[12px] font-bold text-gray-800 uppercase">
+                  Government
+                </p>
+              </div>
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img
+                  src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="hidden md:block">
+              <h1 class="text-2xl font-bold text-green-700">Ikwuano</h1>
+            </div>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a
+              href="/"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >About Us</a
+            >
+            <a
+              href="invest.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Invest</a
+            >
+            <a
+              href="sectors.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Sectors</a
+            >
+            <a
+              href="projects.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Projects</a
+            >
+            <a
+              href="news.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >News</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Contact</a
+            >
+            <a href="report.html" class="bg-green-600 px-5 py-2 text-white rounded-full hover:bg-green-700 font-medium transition">Report/Suggest</a>
+          </nav>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobileMenuBtn"
+            class="lg:hidden text-gray-700 focus:outline-none"
+          >
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <nav id="mobileMenu" class="hidden lg:hidden pb-4 space-y-2">
+          <a
+            href="/"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Home</a
+          >
+          <a
+            href="/about"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >About Us</a
+          >
+          <a
+            href="/invest"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Invest</a
+          >
+          <a
+            href="/sectors"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Sectors</a
+          >
+          <a
+            href="/projects"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Projects</a
+          >
+          <a
+            href="/news"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >News</a
+          >
+          <a
+            href="/contact"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Contact</a
+          >
+          <a
+              href="report"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Report/Suggest</a
+            >
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-cover bg-center text-white py-32">
+      <div
+        class="absolute inset-0 bg-black opacity-40 scale-70 blur-sm"
+        style="
+          background-image: url('images/The_Ekpo_Masquerade_and_his_guider.jpg');
+        "
+      ></div>
+      <!-- Dark overlay to ensure text readability -->
+      <div class="absolute inset-0 bg-black opacity-50"></div>
+
+      <div class="container mx-auto px-4 relative z-10">
+        <div class="max-w-3xl">
+          <h1
+            class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight"
+          >
+            Welcome to the Official Website of Ikwuano LGA
+          </h1>
+          <p class="text-lg md:text-xl lg:text-2xl mb-8">
+            Your gateway to local government services, community information,
+            and investment opportunities.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a
+              href="sectors.html"
+              class="bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-800 transition text-center"
+            >
+              Explore Our Key Sectors
+            </a>
+            <a
+              href="invest.html"
+              class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-green-700 transition text-center"
+            >
+              Invest in Ikwuano LGA
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mayor's Message -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+          <div class="lg:w-1/3">
+            <img
+              src="images/images (1).jpg"
+              alt="Hon. Osinachi .H. Nwaka, Mayor"
+              class="rounded-lg shadow-2xl w-full"
+            />
+          </div>
+          <div class="lg:w-2/3">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+              A Message from the Mayor
+            </h2>
+            <div class="space-y-4 text-gray-700 text-lg leading-relaxed">
+              <p>
+                "It is with immense pleasure and pride that I welcome you to the
+                official website of the Ikwuano Local Government Area. This
+                platform is designed to be a direct and transparent link between
+                the government and our cherished citizens. Our administration is
+                committed to fostering an environment of growth, security, and
+                prosperity for all residents and visitors."
+              </p>
+              <p>
+                "We are dedicated to building a sustainable future by investing
+                in key sectors, improving infrastructure, and promoting our rich
+                cultural heritage. I invite you to explore this website to learn
+                more about our initiatives and how you can partner with us in
+                making Ikwuano a model LGA."
+              </p>
+              <p class="font-semibold text-green-700">
+                Hon. Osinachi .H. Nwaka,<br />
+                Mayor, Ikwuano Local Government Council
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Invest Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12"
+        >
+          Why Invest in Ikwuano LGA?
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <a
+            href="/invest#strategic-location"
+            class="bg-green-50 p-6 rounded-lg hover:shadow-xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-green-700 mb-3">
+              Strategic Location
+            </h3>
+            <p class="text-gray-700">
+              Located at the heart of a major trade route, providing easy access
+              to key markets.
+            </p>
+          </a>
+          <a
+            href="/invest#abundant-resources"
+            class="bg-green-50 p-6 rounded-lg hover:shadow-xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-green-700 mb-3">
+              Abundant Resources
+            </h3>
+            <p class="text-gray-700">
+              Rich in agricultural land and natural resources, perfect for
+              agribusiness and mining.
+            </p>
+          </a>
+          <a
+            href="/invest#favorable-policies"
+            class="bg-green-50 p-6 rounded-lg hover:shadow-xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-green-700 mb-3">
+              Favorable Policies
+            </h3>
+            <p class="text-gray-700">
+              The LGA offers incentives and streamlined processes for new
+              businesses and investors.
+            </p>
+          </a>
+          <a
+            href="/invest#security"
+            class="bg-green-50 p-6 rounded-lg hover:shadow-xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-green-700 mb-3">Security</h3>
+            <p class="text-gray-700">
+              A top priority of the LGA is ensuring a safe and stable
+              environment for all residents and investors.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Sectors Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12"
+        >
+          Explore Our Key Sectors
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <a
+            href="/sectors#agriculture-section"
+            class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Agriculture</h3>
+            <p class="text-gray-600">
+              From crop cultivation to food processing, discover the vast
+              agricultural potential.
+            </p>
+          </a>
+          <a
+            href="/sectors#commerce-industry-section"
+            class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+              Commerce & Industry
+            </h3>
+            <p class="text-gray-600">
+              Explore our vibrant markets and industrial opportunities for
+              business growth.
+            </p>
+          </a>
+          <a
+            href="/sectors#education-health-section"
+            class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+              Education & Health
+            </h3>
+            <p class="text-gray-600">
+              Learn about our commitment to building a healthy and educated
+              community.
+            </p>
+          </a>
+          <a
+            href="/sectors#tourism-culture-section"
+            class="bg-white p-6 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1"
+          >
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+              Tourism & Culture
+            </h3>
+            <p class="text-gray-600">
+              Experience the rich cultural heritage and a wealth of tourist
+              attractions.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-green-700 text-white">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Ready to Partner with Us?
+        </h2>
+        <p class="text-xl mb-8">
+          Our team is ready to assist you in exploring the immense potential of
+          Ikwuano LGA.
+        </p>
+        <a
+          href="contact.html"
+          class="inline-block bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition"
+        >
+          Contact Our Team
+        </a>
+      </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12"
+        >
+          Latest News & Announcements
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- News Item 1 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition"
+          >
+            <img
+              src="https://via.placeholder.com/400x300/059669/ffffff?text=News+1"
+              alt="Governor Otti Commissions the Nkporo Unity and Technology Centre"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Governor Otti Commissions The Nkporo Unity And Technology Centre
+              </h3>
+              <p class="text-sm text-gray-500 mb-2">
+                Published on January 02, 2026, 1:18 p.m.
+              </p>
+              <p class="text-sm text-gray-500 mb-4">by Hon. Prosper Onuoha</p>
+              <p class="text-gray-700 mb-4">
+                Governor Otti Commissions the Nkporo Unity & Technology Center,
+                a landmark project executed by the Nkporo Development Union
+                USA...
+              </p>
+              <a
+                href="/news/governor-otti-commissions-the-nkporo-unity-and-technology-centre/"
+                class="text-green-600 font-semibold hover:text-green-800 transition"
+              >
+                Read More →
+              </a>
+            </div>
+          </div>
+
+          <!-- News Item 2 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition"
+          >
+            <img
+              src="https://via.placeholder.com/400x300/059669/ffffff?text=News+2"
+              alt="Award of Excellence to the Mayor of Ikwuano LGA"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Award Of Excellence To The Mayor Of Ikwuano Lga
+              </h3>
+              <p class="text-sm text-gray-500 mb-2">
+                Published on December 29, 2025, 10:29 a.m.
+              </p>
+              <p class="text-sm text-gray-500 mb-4">by Hon. Prosper Onuoha</p>
+              <p class="text-gray-700 mb-4">
+                Yesterday, the Executive Mayor of Ikwuano LGA, Hon Osinachi .H. Nwaka,
+                attended the Ndi Ebe Abam Annual Festival held in...
+              </p>
+              <a
+                href="/news/award-of-excellence-to-the-mayor-of-ohafia-lga/"
+                class="text-green-600 font-semibold hover:text-green-800 transition"
+              >
+                Read More →
+              </a>
+            </div>
+          </div>
+
+          <!-- News Item 3 -->
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition"
+          >
+            <img
+              src="https://via.placeholder.com/400x300/059669/ffffff?text=News+3"
+              alt="Chief Eleanya Ojuu Commissions First MTN Office in Nkporo"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Hon Osinachi Nwaka Commissions First Mtn Office In Nkporo
+              </h3>
+              <p class="text-sm text-gray-500 mb-2">
+                Published on December 25, 2025, 9:56 a.m.
+              </p>
+              <p class="text-sm text-gray-500 mb-4">by Hon. Prosper Onuoha</p>
+              <p class="text-gray-700 mb-4">
+                Executive Mayor of Ikwuano LGA Commissions First MTN Office in
+                Nkporo Community. Yesterday, the Executive Mayor of Ikwuano
+                LGA...
+              </p>
+              <a
+                href="/news/chief-eleanya-ojuu-commissions-first-mtn-office-in-nkporo/"
+                class="text-green-600 font-semibold hover:text-green-800 transition"
+              >
+                Read More →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="py-12 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-8">
+          Quick Links for Residents
+        </h2>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a
+            href="https://abiapay.com/create-abssin"
+            class="bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition"
+          >
+            Create ABSSIN
+          </a>
+          <a
+            href="news.html"
+            class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
+          >
+            Latest News
+          </a>
+          <a
+            href="report.html"
+            class="bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-700 transition"
+          >
+            Report/Suggest
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div
+              class="bg-white rounded-2xl p-1 flex items-center justify-between mb-6 shadow-lg inline-flex border border-gray-200"
+            >
+              <!-- Abia State Crest (Left) -->
+              <img
+                src="images/abia-logo-removebg-preview.png"
+                alt="Abia State Logo"
+                class="h-12 w-auto"
+              />
+
+              <!-- Text Section (Center) -->
+              <div class="mx-4 leading-none">
+                <p class="text-black font-bold text-lg uppercase">
+                  Abia State
+                </p>
+                <p class="text-black font-bold text-lg uppercase">
+                  Government
+                </p>
+              </div>
+
+              <!-- Local Government Logo (Right) -->
+              <img
+                src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                alt="Ikwuano LGA Logo"
+                class="h-14 w-auto"
+              />
+            </div>
+            <h3 class="text-xl font-bold mb-2">Ikwuano LGA</h3>
+            <p class="text-gray-400 mb-4">
+              Empowering the people for sustainable development.
+            </p>
+            <p class="text-sm text-gray-500">
+              Proudly part of Abia State Government
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="invest.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Invest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="sectors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Sectors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="projects.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="past-mayors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Past Chairmen / Mayors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://abiastate.gov.ng/"
+                  class="text-gray-400 hover:text-white transition"
+                  >Abia State Government Website</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                <span
+                  >Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria</span
+                >
+              </li>
+              <li>
+                <span class="font-semibold text-white">Office Hours:</span
+                ><br />
+                Mon - Fri: 9.00 am. - 5.00 pm
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>
+            © 2025 Ikwuano LGA. All Rights Reserved. | Abia State Government
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileMenuBtn.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+          const icon = mobileMenuBtn.querySelector("i");
+          if (mobileMenu.classList.contains("hidden")) {
+            icon.classList.remove("fa-times");
+            icon.classList.add("fa-bars");
+          } else {
+            icon.classList.remove("fa-bars");
+            icon.classList.add("fa-times");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

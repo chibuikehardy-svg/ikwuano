@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sectors - Ikwuano LGA Official Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: inline-flex;
+        animation: marquee 40s linear infinite;
+      }
+      .ticker-wrapper {
+        overflow: hidden;
+      }
+      .sector-card:hover .sector-icon {
+        transform: scale(1.1);
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-gray-50">
+    <!-- Top Bar with News Ticker (Shared) -->
+    <div class="bg-green-700 text-white py-2 ticker-wrapper">
+      <div class="animate-marquee whitespace-nowrap text-sm">
+        <div class="inline-flex items-center space-x-8 px-4">
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Investment Summit Scheduled for Q2 2026</span>
+            <span class="text-green-300">Jan 05, 2026 |</span>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header (Shared) -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-white font-bold text-[10px]"
+              >
+                <img src="images/abia-logo-removebg-preview.png" alt="" />
+              </div>
+              <div class="leading-tight">
+                <p
+                  class="text-[12px] font-bold text-gray-800 uppercase leading-none mb-1"
+                >
+                  Abia State
+                </p>
+                <p class="text-[12px] font-bold text-gray-800 uppercase">
+                  Government
+                </p>
+              </div>
+              <div
+                class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-white font-bold text-[10px]"
+              >
+                <img
+                  src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                  alt=""
+                />
+              </div>
+            </div>
+            <h1 class="text-xl font-bold text-green-700 hidden md:block">
+              Ikwuano LGA
+            </h1>
+          </div>
+
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a
+              href="ikwuano.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >About Us</a
+            >
+            <a
+              href="invest.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Invest</a
+            >
+            <a
+              href="sectors.html"
+              class="text-green-600 font-bold transition border-b-2 border-green-600"
+              >Sectors</a
+            >
+            <a
+              href="projects.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Projects</a
+            >
+            <a
+              href="news.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >News</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Contact</a
+            >
+            <a
+              href="report.html"
+              class="bg-green-600 px-5 py-2 text-white rounded-full hover:bg-green-700 font-medium transition"
+              >Report/Suggest</a
+            >
+          </nav>
+
+          <button id="mobileMenuBtn" class="lg:hidden text-gray-700">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Title Section -->
+    <section
+      class="bg-green-800 py-16 text-white text-center relative overflow-hidden"
+    >
+      <div class="absolute inset-0 opacity-20">
+        <img
+          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80"
+          class="w-full h-full object-cover"
+          alt="Background"
+        />
+      </div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Key Sectors</h1>
+        <p class="text-xl max-w-2xl mx-auto">
+          Discover the pillars of growth and development that make Ikwuano LGA a
+          land of opportunity.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sector Navigation Shortcuts -->
+    <div class="bg-white border-b sticky top-[72px] z-40 hidden md:block">
+      <div class="container mx-auto px-4 py-3 flex justify-center space-x-8">
+        <a
+          href="#agriculture"
+          class="text-sm font-semibold text-gray-600 hover:text-green-600 uppercase tracking-wider"
+          >Agriculture</a
+        >
+        <a
+          href="#commerce"
+          class="text-sm font-semibold text-gray-600 hover:text-green-600 uppercase tracking-wider"
+          >Commerce</a
+        >
+        <a
+          href="#education"
+          class="text-sm font-semibold text-gray-600 hover:text-green-600 uppercase tracking-wider"
+          >Education & Health</a
+        >
+        <a
+          href="#tourism"
+          class="text-sm font-semibold text-gray-600 hover:text-green-600 uppercase tracking-wider"
+          >Tourism</a
+        >
+      </div>
+    </div>
+
+    <!-- Agriculture Section -->
+    <section id="agriculture" class="py-20 scroll-mt-20">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+          <div class="lg:w-1/2">
+            <div
+              class="inline-block bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold mb-4"
+            >
+              PRIMARY SECTOR
+            </div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">
+              Agriculture & Agribusiness
+            </h2>
+            <p class="text-gray-600 text-lg mb-6">
+              Known as the <strong>"Food Basket of Abia State,"</strong> Ikwuano
+              boasts exceptionally fertile soil. Our agriculture sector is the
+              backbone of the local economy, providing livelihoods for thousands
+              and significant potential for industrial scaling.
+            </p>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i>
+                <span
+                  ><strong>Cash Crops:</strong> Leading producer of Cocoa, Oil
+                  Palm, and Cashew nuts.</span
+                >
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i>
+                <span
+                  ><strong>Food Security:</strong> High-yield production of
+                  Cassava, Yam, and Maize.</span
+                >
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i>
+                <span
+                  ><strong>MOUAU Partnership:</strong> Collaboration with the
+                  Michael Okpara University of Agriculture for modern farming
+                  techniques.</span
+                >
+              </li>
+            </ul>
+            <a
+              href="/invest"
+              class="inline-block bg-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-800 transition"
+              >Agro-Investment Opportunities</a
+            >
+          </div>
+          <div class="lg:w-1/2">
+            <img
+              src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&q=80"
+              alt="Agriculture in Ikwuano"
+              class="rounded-2xl shadow-xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commerce & Industry Section -->
+    <section id="commerce" class="py-20 bg-white scroll-mt-20">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
+          <div class="lg:w-1/2">
+            <div
+              class="inline-block bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold mb-4"
+            >
+              ECONOMIC HUB
+            </div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">
+              Commerce & Industry
+            </h2>
+            <p class="text-gray-600 text-lg mb-6">
+              Ikwuano is a strategic trade link between Umuahia and Akwa Ibom
+              State. Our markets are vibrant centers of exchange for
+              agricultural produce and manufactured goods.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="p-4 border-l-4 border-blue-600 bg-gray-50">
+                <h4 class="font-bold text-gray-800">SME Support</h4>
+                <p class="text-sm text-gray-600">
+                  Local initiatives to provide micro-grants and training for
+                  small business owners.
+                </p>
+              </div>
+              <div class="p-4 border-l-4 border-blue-600 bg-gray-50">
+                <h4 class="font-bold text-gray-800">Industrial Clusters</h4>
+                <p class="text-sm text-gray-600">
+                  Designated areas for palm oil processing mills and cottage
+                  industries.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2">
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80"
+              alt="Commerce in Ikwuano"
+              class="rounded-2xl shadow-xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Health Section -->
+    <section id="education" class="py-20 scroll-mt-20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+          Education & Health
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Education -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-md border border-gray-100"
+          >
+            <div
+              class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-green-700 text-2xl mb-6"
+            >
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Education</h3>
+            <p class="text-gray-600 mb-6">
+              Ikwuano is a premier educational hub in South East Nigeria,
+              hosting the Michael Okpara University of Agriculture, Umudike. Our
+              focus remains on primary and secondary school upgrades to ensure
+              every child has a solid foundation.
+            </p>
+            <div class="flex items-center text-green-700 font-semibold">
+              <i class="fas fa-university mr-2"></i> Home to MOUAU
+            </div>
+          </div>
+          <!-- Health -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-md border border-gray-100"
+          >
+            <div
+              class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center text-red-700 text-2xl mb-6"
+            >
+              <i class="fas fa-hospital-user"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Healthcare</h3>
+            <p class="text-gray-600 mb-6">
+              We are committed to revitalizing Primary Healthcare Centers (PHCs)
+              across all wards. Our "Health-First" initiative focuses on
+              maternal care, child immunization, and affordable healthcare for
+              the elderly.
+            </p>
+            <div class="flex items-center text-red-700 font-semibold">
+              <i class="fas fa-heartbeat mr-2"></i> 10+ PHCs Under Renovation
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tourism & Culture Section -->
+    <section id="tourism" class="py-20 bg-green-900 text-white scroll-mt-20">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8">Tourism & Culture</h2>
+        <p class="text-green-100 max-w-3xl mx-auto text-lg mb-12">
+          Experience the rich heritage of the Ikwuano people. From our
+          traditional festivals to our hospitality, we are a people of deep
+          culture and vibrant celebrations.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="relative group overflow-hidden rounded-xl">
+            <img
+              src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80"
+              alt="Culture"
+              class="w-full h-64 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6"
+            >
+              <h4 class="text-xl font-bold">Traditional Festivals</h4>
+            </div>
+          </div>
+          <div class="relative group overflow-hidden rounded-xl">
+            <img
+              src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&q=80"
+              alt="Landmarks"
+              class="w-full h-64 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6"
+            >
+              <h4 class="text-xl font-bold">Historical Sites</h4>
+            </div>
+          </div>
+          <div class="relative group overflow-hidden rounded-xl">
+            <img
+              src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&q=80"
+              alt="Hospitality"
+              class="w-full h-64 object-cover transition duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6"
+            >
+              <h4 class="text-xl font-bold">Local Cuisine</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div
+              class="bg-white rounded-2xl p-1 flex items-center justify-between mb-6 shadow-lg inline-flex border border-gray-200"
+            >
+              <!-- Abia State Crest (Left) -->
+              <img
+                src="images/abia-logo-removebg-preview.png"
+                alt="Abia State Logo"
+                class="h-12 w-auto"
+              />
+
+              <!-- Text Section (Center) -->
+              <div class="mx-4 leading-none">
+                <p class="text-black font-bold text-lg uppercase">
+                  Abia State
+                </p>
+                <p class="text-black font-bold text-lg uppercase">
+                  Government
+                </p>
+              </div>
+
+              <!-- Local Government Logo (Right) -->
+              <img
+                src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                alt="Ikwuano LGA Logo"
+                class="h-14 w-auto"
+              />
+            </div>
+            <h3 class="text-xl font-bold mb-2">Ikwuano LGA</h3>
+            <p class="text-gray-400 mb-4">
+              Empowering the people for sustainable development.
+            </p>
+            <p class="text-sm text-gray-500">
+              Proudly part of Abia State Government
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="invest.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Invest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="sectors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Sectors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="projects.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="past-mayors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Past Chairmen / Mayors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://abiastate.gov.ng/"
+                  class="text-gray-400 hover:text-white transition"
+                  >Abia State Government Website</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                <span
+                  >Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria</span
+                >
+              </li>
+              <li>
+                <span class="font-semibold text-white">Office Hours:</span
+                ><br />
+                Mon - Fri: 9.00 am. - 5.00 pm
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>
+            © 2025 Ikwuano LGA. All Rights Reserved. | Abia State Government
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Logic
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.createElement("div");
+      mobileMenu.className =
+        "hidden lg:hidden bg-white px-4 py-4 space-y-2 border-t";
+      mobileMenu.innerHTML = `
+            <a href="/" class="block py-2 text-gray-700">Home</a>
+            <a href="/invest" class="block py-2 text-gray-700">Invest</a>
+            <a href="/sectors" class="block py-2 text-green-600 font-bold">Sectors</a>
+            <a href="/news" class="block py-2 text-gray-700">News</a>
+        `;
+      document.querySelector("header .container").appendChild(mobileMenu);
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

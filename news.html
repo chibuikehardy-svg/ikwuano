@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News & Updates | Official Website of Ikwuano LGA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: inline-flex;
+        animation: marquee 40s linear infinite;
+      }
+      .ticker-wrapper {
+        overflow: hidden;
+      }
+      .news-card:hover img {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-gray-50">
+    <!-- Top Bar with News Ticker (Consistent with Home) -->
+    <div class="bg-green-700 text-white py-2 ticker-wrapper">
+      <div class="animate-marquee whitespace-nowrap text-sm">
+        <div class="inline-flex items-center space-x-8 px-4">
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header (Consistent with Home) -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img src="images/abia-logo-removebg-preview.png" alt="" />
+              </div>
+              <div class="leading-tight">
+                <p
+                  class="text-[12px] font-bold text-gray-800 uppercase leading-none mb-1"
+                >
+                  Abia State
+                </p>
+                <p class="text-[12px] font-bold text-gray-800 uppercase">
+                  Government
+                </p>
+              </div>
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img
+                  src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="hidden md:block">
+              <h1 class="text-2xl font-bold text-green-700">Ikwuano</h1>
+            </div>
+          </div>
+
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a
+              href="ikwuano.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >About Us</a
+            >
+            <a
+              href="invest.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Invest</a
+            >
+            <a
+              href="sectors.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Sectors</a
+            >
+            <a
+              href="projects.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Projects</a
+            >
+            <a
+              href="news.html"
+              class="text-green-600 font-bold border-b-2 border-green-600 transition"
+              >News</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Contact</a
+            >
+            <a
+              href="report.html"
+              class="bg-green-600 px-5 py-2 text-white rounded-full hover:bg-green-700 font-medium transition"
+              >Report/Suggest</a
+            >
+          </nav>
+
+          <button
+            id="mobileMenuBtn"
+            class="lg:hidden text-gray-700 focus:outline-none"
+          >
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Title Section -->
+    <section class="bg-green-800 text-white py-12">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold mb-2">News & Press Releases</h1>
+        <p class="text-green-100">
+          Stay updated with the latest happenings and official announcements
+          from Ikwuano LGA.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <!-- News Feed -->
+        <div class="lg:w-2/3">
+          <!-- Search & Filter (Mobile) -->
+          <div class="mb-8 lg:hidden">
+            <div class="relative">
+              <input
+                type="text"
+                placeholder="Search news..."
+                class="w-full pl-10 pr-4 py-2 border rounded-lg focus:ring-2 focus:ring-green-500 outline-none"
+              />
+              <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+            </div>
+          </div>
+
+          <div class="space-y-8">
+            <!-- Featured News Item -->
+            <article
+              class="bg-white rounded-xl shadow-md overflow-hidden news-card transition duration-300"
+            >
+              <div class="md:flex">
+                <div class="md:shrink-0">
+                  <img
+                    class="h-64 w-full object-cover md:w-64"
+                    src="https://via.placeholder.com/600x400/059669/ffffff?text=Major+Project"
+                    alt="Project Commissioning"
+                  />
+                </div>
+                <div class="p-8">
+                  <div
+                    class="uppercase tracking-wide text-sm text-green-600 font-bold"
+                  >
+                    Infrastructure
+                  </div>
+                  <a
+                    href="/news/governor-otti-commissions-the-nkporo-unity-and-technology-centre/"
+                    class="block mt-1 text-2xl leading-tight font-bold text-gray-900 hover:text-green-700"
+                    >Governor Otti Commissions The Nkporo Unity And Technology
+                    Centre</a
+                  >
+                  <p class="mt-2 text-gray-600">
+                    A landmark project executed by the Nkporo Development Union
+                    USA, aimed at boosting technological literacy and community
+                    unity...
+                  </p>
+                  <div class="mt-4 flex items-center text-sm text-gray-500">
+                    <i class="far fa-calendar-alt mr-2"></i> Jan 02, 2026
+                    <span class="mx-2">•</span>
+                    <i class="far fa-user mr-2"></i> Hon. Prosper Onuoha
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- News Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+              <!-- News Item 2 -->
+              <div
+                class="bg-white rounded-lg shadow overflow-hidden news-card transition duration-300"
+              >
+                <img
+                  src="https://via.placeholder.com/400x250/059669/ffffff?text=Award"
+                  alt="Award News"
+                  class="w-full h-48 object-cover transition-transform duration-500"
+                />
+                <div class="p-6">
+                  <span class="text-xs font-bold text-blue-600 uppercase"
+                    >Politics</span
+                  >
+                  <h3
+                    class="text-xl font-bold mt-2 mb-3 text-gray-800 hover:text-green-700 transition"
+                  >
+                    <a href="#"
+                      >Award Of Excellence To The Mayor Of Ikwuano LGA</a
+                    >
+                  </h3>
+                  <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                    Yesterday, the Executive Mayor of Ikwuano LGA, Chief Eleanya
+                    Ojuu Kalu, attended the Ndi Ebe Abam Annual Festival...
+                  </p>
+                  <div class="text-xs text-gray-500">Dec 29, 2025</div>
+                </div>
+              </div>
+
+              <!-- News Item 3 -->
+              <div
+                class="bg-white rounded-lg shadow overflow-hidden news-card transition duration-300"
+              >
+                <img
+                  src="https://via.placeholder.com/400x250/059669/ffffff?text=MTN+Office"
+                  alt="MTN Office"
+                  class="w-full h-48 object-cover transition-transform duration-500"
+                />
+                <div class="p-6">
+                  <span class="text-xs font-bold text-orange-600 uppercase"
+                    >Commerce</span
+                  >
+                  <h3
+                    class="text-xl font-bold mt-2 mb-3 text-gray-800 hover:text-green-700 transition"
+                  >
+                    <a href="#"
+                      >Chief Eleanya Ojuu Commissions First MTN Office In
+                      Nkporo</a
+                    >
+                  </h3>
+                  <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                    Enhancing communication and digital access for the people of
+                    Nkporo community through strategic partnership...
+                  </p>
+                  <div class="text-xs text-gray-500">Dec 25, 2025</div>
+                </div>
+              </div>
+
+              <!-- News Item 4 -->
+              <div
+                class="bg-white rounded-lg shadow overflow-hidden news-card transition duration-300"
+              >
+                <img
+                  src="https://via.placeholder.com/400x250/059669/ffffff?text=Health"
+                  alt="Health"
+                  class="w-full h-48 object-cover transition-transform duration-500"
+                />
+                <div class="p-6">
+                  <span class="text-xs font-bold text-green-600 uppercase"
+                    >Health</span
+                  >
+                  <h3
+                    class="text-xl font-bold mt-2 mb-3 text-gray-800 hover:text-green-700 transition"
+                  >
+                    <a href="#">Free Medical Outreach for Ikwuano Residents</a>
+                  </h3>
+                  <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                    The local government council announces a three-day free
+                    medical checkup and treatment program for all communities...
+                  </p>
+                  <div class="text-xs text-gray-500">Dec 20, 2025</div>
+                </div>
+              </div>
+
+              <!-- News Item 5 -->
+              <div
+                class="bg-white rounded-lg shadow overflow-hidden news-card transition duration-300"
+              >
+                <img
+                  src="https://via.placeholder.com/400x250/059669/ffffff?text=Agric"
+                  alt="Agric"
+                  class="w-full h-48 object-cover transition-transform duration-500"
+                />
+                <div class="p-6">
+                  <span class="text-xs font-bold text-brown-600 uppercase"
+                    >Agriculture</span
+                  >
+                  <h3
+                    class="text-xl font-bold mt-2 mb-3 text-gray-800 hover:text-green-700 transition"
+                  >
+                    <a href="#">Empowering Farmers with Modern Tools</a>
+                  </h3>
+                  <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                    Mayor distributes high-yield seedlings and modern farming
+                    equipment to local cooperatives to boost food security...
+                  </p>
+                  <div class="text-xs text-gray-500">Dec 15, 2025</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-12">
+              <nav class="inline-flex rounded-md shadow">
+                <a
+                  href="#"
+                  class="px-4 py-2 border rounded-l-md bg-white text-gray-500 hover:bg-gray-50"
+                  >Previous</a
+                >
+                <a
+                  href="#"
+                  class="px-4 py-2 border bg-green-600 text-white font-bold"
+                  >1</a
+                >
+                <a
+                  href="#"
+                  class="px-4 py-2 border bg-white text-gray-700 hover:bg-gray-50"
+                  >2</a
+                >
+                <a
+                  href="#"
+                  class="px-4 py-2 border bg-white text-gray-700 hover:bg-gray-50"
+                  >3</a
+                >
+                <a
+                  href="#"
+                  class="px-4 py-2 border rounded-r-md bg-white text-gray-500 hover:bg-gray-50"
+                  >Next</a
+                >
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="lg:w-1/3 space-y-8">
+          <!-- Search -->
+          <div class="hidden lg:block bg-white p-6 rounded-lg shadow-md">
+            <h4 class="text-lg font-bold mb-4 text-gray-800 border-b pb-2">
+              Search News
+            </h4>
+            <div class="relative">
+              <input
+                type="text"
+                placeholder="Keywords..."
+                class="w-full pl-10 pr-4 py-2 border rounded-lg focus:ring-2 focus:ring-green-500 outline-none"
+              />
+              <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h4 class="text-lg font-bold mb-4 text-gray-800 border-b pb-2">
+              Categories
+            </h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="flex justify-between text-gray-600 hover:text-green-600 transition"
+                  ><span>Infrastructure</span>
+                  <span class="bg-gray-100 px-2 rounded text-xs py-1"
+                    >12</span
+                  ></a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="flex justify-between text-gray-600 hover:text-green-600 transition"
+                  ><span>Politics</span>
+                  <span class="bg-gray-100 px-2 rounded text-xs py-1"
+                    >8</span
+                  ></a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="flex justify-between text-gray-600 hover:text-green-600 transition"
+                  ><span>Agriculture</span>
+                  <span class="bg-gray-100 px-2 rounded text-xs py-1"
+                    >15</span
+                  ></a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="flex justify-between text-gray-600 hover:text-green-600 transition"
+                  ><span>Health & Education</span>
+                  <span class="bg-gray-100 px-2 rounded text-xs py-1"
+                    >20</span
+                  ></a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="flex justify-between text-gray-600 hover:text-green-600 transition"
+                  ><span>Announcements</span>
+                  <span class="bg-gray-100 px-2 rounded text-xs py-1"
+                    >5</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Recent Posts -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h4 class="text-lg font-bold mb-4 text-gray-800 border-b pb-2">
+              Recent Updates
+            </h4>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3">
+                <img
+                  src="https://via.placeholder.com/60"
+                  class="rounded object-cover"
+                  alt="thumb"
+                />
+                <div>
+                  <a
+                    href="#"
+                    class="text-sm font-bold text-gray-800 hover:text-green-600 line-clamp-2"
+                    >New Road Construction Flagged off in Ikwuano</a
+                  >
+                  <span class="text-xs text-gray-500">2 days ago</span>
+                </div>
+              </div>
+              <div class="flex items-center space-x-3">
+                <img
+                  src="https://via.placeholder.com/60"
+                  class="rounded object-cover"
+                  alt="thumb"
+                />
+                <div>
+                  <a
+                    href="#"
+                    class="text-sm font-bold text-gray-800 hover:text-green-600 line-clamp-2"
+                    >Youth Empowerment Program Applications Open</a
+                  >
+                  <span class="text-xs text-gray-500">5 days ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="bg-green-700 p-6 rounded-lg shadow-md text-white">
+            <h4 class="text-lg font-bold mb-2">Join Newsletter</h4>
+            <p class="text-sm text-green-100 mb-4">
+              Get the latest news directly in your inbox.
+            </p>
+            <form class="space-y-3">
+              <input
+                type="email"
+                placeholder="Email Address"
+                class="w-full px-4 py-2 rounded text-gray-800 outline-none"
+              />
+              <button
+                class="w-full bg-white text-green-700 font-bold py-2 rounded hover:bg-gray-100 transition"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div
+              class="bg-white rounded-2xl p-1 flex items-center justify-between mb-6 shadow-lg inline-flex border border-gray-200"
+            >
+              <!-- Abia State Crest (Left) -->
+              <img
+                src="images/abia-logo-removebg-preview.png"
+                alt="Abia State Logo"
+                class="h-12 w-auto"
+              />
+
+              <!-- Text Section (Center) -->
+              <div class="mx-4 leading-none">
+                <p class="text-black font-bold text-lg uppercase">
+                  Abia State
+                </p>
+                <p class="text-black font-bold text-lg uppercase">
+                  Government
+                </p>
+              </div>
+
+              <!-- Local Government Logo (Right) -->
+              <img
+                src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                alt="Ikwuano LGA Logo"
+                class="h-14 w-auto"
+              />
+            </div>
+            <h3 class="text-xl font-bold mb-2">Ikwuano LGA</h3>
+            <p class="text-gray-400 mb-4">
+              Empowering the people for sustainable development.
+            </p>
+            <p class="text-sm text-gray-500">
+              Proudly part of Abia State Government
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="invest.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Invest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="sectors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Sectors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="projects.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="past-mayors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Past Chairmen / Mayors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://abiastate.gov.ng/"
+                  class="text-gray-400 hover:text-white transition"
+                  >Abia State Government Website</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                <span
+                  >Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria</span
+                >
+              </li>
+              <li>
+                <span class="font-semibold text-white">Office Hours:</span
+                ><br />
+                Mon - Fri: 9.00 am. - 5.00 pm
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>
+            © 2025 Ikwuano LGA. All Rights Reserved. | Abia State Government
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileMenuBtn.addEventListener("click", function () {
+          // Mobile menu logic matches Home page
+          alert("Mobile menu clicked (Toggle logic should be added here)");
+        });
+      });
+    </script>
+  </body>
+</html>

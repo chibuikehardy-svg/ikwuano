@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Ikwuano LGA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: inline-flex;
+        animation: marquee 40s linear infinite;
+      }
+      .ticker-wrapper {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="font-sans">
+    <!-- Top Bar with News Ticker -->
+    <div class="bg-green-700 text-white py-2 ticker-wrapper">
+      <div class="animate-marquee whitespace-nowrap text-sm">
+        <div class="inline-flex items-center space-x-8 px-4">
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span
+              >Chief Eleanya Ojuu Commissions First Mtn Office In Nkporo</span
+            >
+            <span class="text-green-300">Dec 25, 2025 09:56 |</span>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span
+              >Chief Eleanya Ojuu Commissions First Mtn Office In Nkporo</span
+            >
+            <span class="text-green-300">Dec 25, 2025 09:56 |</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img src="images/abia-logo-removebg-preview.png" alt="" />
+              </div>
+              <div class="leading-tight">
+                <p
+                  class="text-[12px] font-bold text-gray-800 uppercase leading-none mb-1"
+                >
+                  Abia State
+                </p>
+                <p class="text-[12px] font-bold text-gray-800 uppercase">
+                  Government
+                </p>
+              </div>
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png" alt="">
+              </div>
+            </div>
+            <div class="hidden md:block">
+              <h1 class="text-2xl font-bold text-green-700">Ikwuano</h1>
+            </div>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a
+              href="ikwuano.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-green-600 font-medium transition border-b-2 border-green-600"
+              >About Us</a
+            >
+            <a
+              href="invest.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Invest</a
+            >
+            <a
+              href="sectors.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Sectors</a
+            >
+            <a
+              href="projects.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Projects</a
+            >
+            <a
+              href="news.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >News</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Contact</a
+            >
+            <a
+              href="report.html"
+              class="bg-green-600 px-5 py-2 text-white rounded-full hover:bg-green-700 font-medium transition"
+              >Report/Suggest</a
+            >
+          </nav>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobileMenuBtn"
+            class="lg:hidden text-gray-700 focus:outline-none"
+          >
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <nav id="mobileMenu" class="hidden lg:hidden pb-4 space-y-2">
+          <a
+            href="/"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Home</a
+          >
+          <a href="/about" class="block py-2 text-green-600 transition"
+            >About Us</a
+          >
+          <a
+            href="/invest"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Invest</a
+          >
+          <a
+            href="/sectors"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Sectors</a
+          >
+          <a
+            href="/projects"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Projects</a
+          >
+          <a
+            href="/news"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >News</a
+          >
+          <a
+            href="/contact"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Contact</a
+          >
+          <a
+            href="/report"
+            class="block py-2 text-gray-700 hover:text-green-600 transition"
+            >Report/Suggest</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="relative bg-gradient-to-r from-green-600 to-green-800 text-white py-20"
+    >
+      <div class="absolute inset-0 bg-black opacity-40"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <div class="max-w-3xl">
+          <h1 class="text-4xl md:text-5xl font-bold mb-4">About Ikwuano LGA</h1>
+          <p class="text-lg md:text-xl">
+            Learn about our history, leadership, vision, and commitment to
+            building a prosperous community.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+            Our Local Government Area
+          </h2>
+          <div class="space-y-4 text-gray-700 text-lg leading-relaxed">
+            <p>
+              Ikwuano Local Government Area is one of the 17 local government
+              areas in Abia State, Nigeria. Located in the central part of Abia
+              State, Ikwuano is known for its rich cultural heritage, abundant
+              natural resources, and vibrant communities. The LGA serves as a
+              vital economic and cultural hub in the region.
+            </p>
+            <p>
+              With its headquarters in Ebem Ikwuano, the LGA is committed to
+              providing quality services to its residents, promoting sustainable
+              development, and creating an enabling environment for economic
+              growth and social prosperity. Our administration is dedicated to
+              transparency, accountability, and inclusive governance.
+            </p>
+            <p>
+              Ikwuano LGA is home to diverse communities with rich traditions
+              and a strong sense of unity. We take pride in our agricultural
+              prowess, entrepreneurial spirit, and the warmth of our people. Our
+              vision is to transform Ikwuano into a model local government area
+              that offers quality of life, economic opportunities, and
+              sustainable development for all.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12"
+        >
+          Our Leadership
+        </h2>
+
+        <!-- Mayor -->
+        <div class="max-w-5xl mx-auto mb-16">
+          <div
+            class="flex flex-col lg:flex-row items-center gap-8 bg-white rounded-lg shadow-lg p-8"
+          >
+            <div class="lg:w-1/3">
+              <img
+                src="https://via.placeholder.com/350x400/059669/ffffff?text=Mayor"
+                alt="Hon. Chief Eleanya Kalu Ojuu"
+                class="rounded-lg shadow-xl w-full"
+              />
+            </div>
+            <div class="lg:w-2/3">
+              <h3 class="text-2xl font-bold text-gray-800 mb-2">
+                Hon. Chief Eleanya Kalu Ojuu
+              </h3>
+              <p class="text-green-600 font-semibold mb-4">
+                Executive Mayor, Ikwuano Local Government Council
+              </p>
+              <div class="space-y-3 text-gray-700 leading-relaxed">
+                <p>
+                  Hon. Chief Eleanya Kalu Ojuu is the Executive Mayor of Ikwuano
+                  Local Government Area. A visionary leader with a passion for
+                  community development, he has championed numerous initiatives
+                  aimed at improving infrastructure, education, healthcare, and
+                  economic opportunities across the LGA.
+                </p>
+                <p>
+                  Under his leadership, Ikwuano has witnessed significant
+                  progress in key sectors including agriculture, commerce, and
+                  technology. His administration is committed to transparency,
+                  accountability, and participatory governance, ensuring that
+                  every resident has a voice in the development of their
+                  community.
+                </p>
+                <p>
+                  Chief Ojuu's vision is to make Ikwuano a beacon of sustainable
+                  development, where residents enjoy improved quality of life,
+                  businesses thrive, and cultural heritage is preserved for
+                  future generations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Management Team -->
+        <div class="max-w-6xl mx-auto">
+          <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">
+            Management Team
+          </h3>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Team Member 1 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+              <img
+                src="https://via.placeholder.com/300x350/059669/ffffff?text=Vice+Chair"
+                alt="Vice Chairman"
+                class="w-full h-64 object-cover"
+              />
+              <div class="p-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-1">
+                  Hon. [Name]
+                </h4>
+                <p class="text-green-600 font-semibold mb-3">Vice Chairman</p>
+                <p class="text-gray-600 text-sm">
+                  Supporting the Mayor in executing the LGA's vision and
+                  overseeing key developmental projects.
+                </p>
+              </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+              <img
+                src="https://via.placeholder.com/300x350/059669/ffffff?text=Secretary"
+                alt="Secretary"
+                class="w-full h-64 object-cover"
+              />
+              <div class="p-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-1">
+                  Hon. [Name]
+                </h4>
+                <p class="text-green-600 font-semibold mb-3">
+                  Secretary to the LGA
+                </p>
+                <p class="text-gray-600 text-sm">
+                  Managing administrative affairs and ensuring smooth
+                  coordination across all departments.
+                </p>
+              </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+              <img
+                src="https://via.placeholder.com/300x350/059669/ffffff?text=Treasurer"
+                alt="Treasurer"
+                class="w-full h-64 object-cover"
+              />
+              <div class="p-6">
+                <h4 class="text-xl font-bold text-gray-800 mb-1">
+                  Hon. [Name]
+                </h4>
+                <p class="text-green-600 font-semibold mb-3">Treasurer</p>
+                <p class="text-gray-600 text-sm">
+                  Overseeing financial management, budgeting, and ensuring
+                  fiscal responsibility.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-12">
+            <!-- Vision -->
+            <div class="bg-green-50 rounded-lg p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="bg-green-600 rounded-full p-4 mr-4">
+                  <i class="fas fa-eye text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800">Our Vision</h3>
+              </div>
+              <p class="text-gray-700 leading-relaxed">
+                To build a prosperous, secure, and sustainable Ikwuano LGA where
+                every resident enjoys quality education, accessible healthcare,
+                economic opportunities, and improved infrastructure. We envision
+                a community that celebrates its cultural heritage while
+                embracing innovation and progress.
+              </p>
+            </div>
+
+            <!-- Mission -->
+            <div class="bg-blue-50 rounded-lg p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="bg-blue-600 rounded-full p-4 mr-4">
+                  <i class="fas fa-bullseye text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800">Our Mission</h3>
+              </div>
+              <p class="text-gray-700 leading-relaxed">
+                To deliver efficient, transparent, and accountable governance
+                that promotes inclusive development, empowers residents,
+                attracts investment, and creates lasting partnerships. We are
+                committed to building infrastructure, strengthening
+                institutions, and fostering an environment where businesses and
+                individuals thrive.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12"
+        >
+          Our Core Values
+        </h2>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Value 1 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-lg text-center hover:shadow-xl transition"
+          >
+            <div
+              class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-hands-helping text-green-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-3">Integrity</h4>
+            <p class="text-gray-600">
+              We uphold the highest standards of honesty, transparency, and
+              ethical conduct in all our activities.
+            </p>
+          </div>
+
+          <!-- Value 2 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-lg text-center hover:shadow-xl transition"
+          >
+            <div
+              class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-users text-blue-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-3">Inclusivity</h4>
+            <p class="text-gray-600">
+              We ensure that every resident has equal access to opportunities
+              and participates in governance.
+            </p>
+          </div>
+
+          <!-- Value 3 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-lg text-center hover:shadow-xl transition"
+          >
+            <div
+              class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-lightbulb text-purple-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-3">Innovation</h4>
+            <p class="text-gray-600">
+              We embrace new ideas, technologies, and approaches to solve
+              challenges and improve service delivery.
+            </p>
+          </div>
+
+          <!-- Value 4 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-lg text-center hover:shadow-xl transition"
+          >
+            <div
+              class="bg-orange-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-leaf text-orange-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-bold text-gray-800 mb-3">Sustainability</h4>
+            <p class="text-gray-600">
+              We promote development that meets present needs without
+              compromising future generations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demographics Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+            Demographics & Geography
+          </h2>
+
+          <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <!-- Location -->
+            <div class="bg-gray-50 rounded-lg p-6">
+              <h4
+                class="text-xl font-bold text-gray-800 mb-4 flex items-center"
+              >
+                <i class="fas fa-map-marker-alt text-green-600 mr-3"></i>
+                Location
+              </h4>
+              <p class="text-gray-700">
+                Ikwuano Local Government Area is located in the central part of
+                Abia State, Nigeria. The LGA headquarters is situated in Ebem
+                Ikwuano.
+              </p>
+            </div>
+
+            <!-- Area -->
+            <div class="bg-gray-50 rounded-lg p-6">
+              <h4
+                class="text-xl font-bold text-gray-800 mb-4 flex items-center"
+              >
+                <i class="fas fa-globe text-green-600 mr-3"></i>
+                Area Coverage
+              </h4>
+              <p class="text-gray-700">
+                The LGA covers a substantial land area with diverse terrain
+                suitable for agriculture, residential, and commercial
+                development.
+              </p>
+            </div>
+
+            <!-- Population -->
+            <div class="bg-gray-50 rounded-lg p-6">
+              <h4
+                class="text-xl font-bold text-gray-800 mb-4 flex items-center"
+              >
+                <i class="fas fa-users text-green-600 mr-3"></i>
+                Population
+              </h4>
+              <p class="text-gray-700">
+                Home to a vibrant and growing population comprising diverse
+                communities with rich cultural traditions.
+              </p>
+            </div>
+
+            <!-- Communities -->
+            <div class="bg-gray-50 rounded-lg p-6">
+              <h4
+                class="text-xl font-bold text-gray-800 mb-4 flex items-center"
+              >
+                <i class="fas fa-home text-green-600 mr-3"></i>
+                Communities
+              </h4>
+              <p class="text-gray-700">
+                The LGA comprises several autonomous communities including
+                Nkporo, Ariam, Ibere, Oboro, and others.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historical Legacy Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+            Our Historical Legacy
+          </h2>
+          <div class="space-y-6 text-gray-700 text-lg leading-relaxed">
+            <p>
+              Ikwuano Local Government Area has a rich historical heritage
+              dating back several centuries. The area is renowned for its
+              vibrant cultural traditions, strong community bonds, and
+              contributions to the economic and social development of Abia
+              State.
+            </p>
+            <p>
+              The communities within Ikwuano have maintained their unique
+              identities while working together for common prosperity.
+              Traditional institutions continue to play vital roles in
+              preserving cultural heritage, resolving disputes, and promoting
+              unity.
+            </p>
+            <p>
+              Throughout its history, Ikwuano has been home to notable leaders,
+              scholars, and entrepreneurs who have contributed significantly to
+              regional and national development. The LGA takes pride in this
+              legacy and remains committed to building on these foundations for
+              future generations.
+            </p>
+          </div>
+          <div class="mt-8">
+            <a
+              href="past-mayors.html"
+              class="inline-block bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition"
+            >
+              View Past Chairmen/Mayors
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-green-700 text-white">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Join Us in Building a Better Ikwuano
+        </h2>
+        <p class="text-xl mb-8 max-w-2xl mx-auto">
+          Whether you're a resident, investor, or partner, we invite you to be
+          part of our journey toward sustainable development and prosperity.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="invest.html"
+            class="inline-block bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition"
+          >
+            Explore Investment Opportunities
+          </a>
+          <a
+            href="contact.html"
+            class="inline-block bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-green-700 transition"
+          >
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div
+              class="bg-white rounded-2xl p-1 flex items-center justify-between mb-6 shadow-lg inline-flex border border-gray-200"
+            >
+              <!-- Abia State Crest (Left) -->
+              <img
+                src="images/abia-logo-removebg-preview.png"
+                alt="Abia State Logo"
+                class="h-12 w-auto"
+              />
+
+              <!-- Text Section (Center) -->
+              <div class="mx-4 leading-none">
+                <p class="text-black font-bold text-lg uppercase">
+                  Abia State
+                </p>
+                <p class="text-black font-bold text-lg uppercase">
+                  Government
+                </p>
+              </div>
+
+              <!-- Local Government Logo (Right) -->
+              <img
+                src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                alt="Ikwuano LGA Logo"
+                class="h-14 w-auto"
+              />
+            </div>
+            <h3 class="text-xl font-bold mb-2">Ikwuano LGA</h3>
+            <p class="text-gray-400 mb-4">
+              Empowering the people for sustainable development.
+            </p>
+            <p class="text-sm text-gray-500">
+              Proudly part of Abia State Government
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="invest.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Invest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="sectors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Sectors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="projects.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="past-mayors.com"
+                  class="text-gray-400 hover:text-white transition"
+                  >Past Chairmen / Mayors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://abiastate.gov.ng/"
+                  class="text-gray-400 hover:text-white transition"
+                  >Abia State Government Website</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                <span
+                  >Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria</span
+                >
+              </li>
+              <li>
+                <span class="font-semibold text-white">Office Hours:</span
+                ><br />
+                Mon - Fri: 9.00 am. - 5.00 pm
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>
+            © 2025 Ikwuano LGA. All Rights Reserved. | Abia State Government
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileMenuBtn.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+          const icon = mobileMenuBtn.querySelector("i");
+          if (mobileMenu.classList.contains("hidden")) {
+            icon.classList.remove("fa-times");
+            icon.classList.add("fa-bars");
+          } else {
+            icon.classList.remove("fa-bars");
+            icon.classList.add("fa-times");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

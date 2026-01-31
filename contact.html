@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Official Website of Ikwuano LGA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: inline-flex;
+        animation: marquee 40s linear infinite;
+      }
+      .ticker-wrapper {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-gray-50">
+    <!-- Top Bar with News Ticker -->
+    <div class="bg-green-700 text-white py-2 ticker-wrapper">
+      <div class="animate-marquee whitespace-nowrap text-sm">
+        <div class="inline-flex items-center space-x-8 px-4">
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >BREAKING NEWS</span
+            >
+            <span>Award Of Excellence To The Mayor Of Ikwuano Lga</span>
+            <span class="text-green-300">Dec 29, 2025 10:29 |</span>
+          </div>
+          <!-- Duplicate for loop -->
+          <div class="inline-flex items-center space-x-2">
+            <span class="bg-red-600 px-2 py-1 text-xs font-bold rounded"
+              >LATEST UPDATES</span
+            >
+            <span
+              >Governor Otti Commissions The Nkporo Unity And Technology
+              Centre</span
+            >
+            <span class="text-green-300">Jan 02, 2026 13:18 |</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center space-x-3">
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img src="images/abia-logo-removebg-preview.png" alt="" />
+              </div>
+              <div class="leading-tight">
+                <p
+                  class="text-[12px] font-bold text-gray-800 uppercase leading-none mb-1"
+                >
+                  Abia State
+                </p>
+                <p class="text-[12px] font-bold text-gray-800 uppercase">
+                  Government
+                </p>
+              </div>
+              <div
+                class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-white font-bold text-xs"
+              >
+                <img
+                  src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="hidden md:block">
+              <h1 class="text-2xl font-bold text-green-700">Ikwuano</h1>
+            </div>
+          </div>
+
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a
+              href="ikwuano.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >About Us</a
+            >
+            <a
+              href="invest.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Invest</a
+            >
+            <a
+              href="sectors.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Sectors</a
+            >
+            <a
+              href="projects.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >Projects</a
+            >
+            <a
+              href="news.html"
+              class="text-gray-700 hover:text-green-600 font-medium transition"
+              >News</a
+            >
+            <a
+              href="contact.html"
+              class="text-green-600 font-bold border-b-2 border-green-600 transition"
+              >Contact</a
+            >
+            <a
+              href="report.html"
+              class="bg-green-600 px-5 py-2 text-white rounded-full hover:bg-green-700 font-medium transition"
+              >Report/Suggest</a
+            >
+          </nav>
+
+          <button
+            id="mobileMenuBtn"
+            class="lg:hidden text-gray-700 focus:outline-none"
+          >
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="bg-green-800 text-white py-16">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
+        <p class="text-xl text-green-100 max-w-2xl mx-auto">
+          Have questions or suggestions? We are here to listen and serve the
+          people of Ikwuano LGA.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-3 gap-12">
+          <!-- Contact Info Cards -->
+          <div class="lg:col-span-1 space-y-6">
+            <div
+              class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-600"
+            >
+              <div class="flex items-start space-x-4">
+                <div class="bg-green-100 p-3 rounded-lg text-green-700">
+                  <i class="fas fa-map-marker-alt text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-800 text-lg">Main Office</h3>
+                  <p class="text-gray-600 mt-1">
+                    Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600"
+            >
+              <div class="flex items-start space-x-4">
+                <div class="bg-blue-100 p-3 rounded-lg text-blue-700">
+                  <i class="fas fa-phone-alt text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-800 text-lg">Call Support</h3>
+                  <p class="text-gray-600 mt-1">+234 (0) 800 IKWUANO</p>
+                  <p class="text-sm text-gray-500">Mon - Fri, 9am - 5pm</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-orange-600"
+            >
+              <div class="flex items-start space-x-4">
+                <div class="bg-orange-100 p-3 rounded-lg text-orange-700">
+                  <i class="fas fa-envelope text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-800 text-lg">Email Us</h3>
+                  <p class="text-gray-600 mt-1">info@ikwuanolga.ab.gov.ng</p>
+                  <p class="text-gray-600">support@ikwuanolga.ab.gov.ng</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-2">
+            <div class="bg-white p-8 md:p-12 rounded-xl shadow-lg">
+              <h2 class="text-3xl font-bold text-gray-800 mb-8">
+                Send us a Message
+              </h2>
+              <form id="contact-form" class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-gray-700"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="John Doe"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent outline-none transition"
+                  />
+                </div>
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-gray-700"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    placeholder="john@example.com"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent outline-none transition"
+                  />
+                </div>
+                <div class="space-y-2 md:col-span-2">
+                  <label class="text-sm font-semibold text-gray-700"
+                    >Subject</label
+                  >
+                  <select
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent outline-none transition"
+                  >
+                    <option>General Inquiry</option>
+                    <option>Investment Opportunity</option>
+                    <option>Report an Issue</option>
+                    <option>Media/Press</option>
+                  </select>
+                </div>
+                <div class="space-y-2 md:col-span-2">
+                  <label class="text-sm font-semibold text-gray-700"
+                    >Message</label
+                  >
+                  <textarea
+                    rows="5"
+                    placeholder="How can we help you?"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent outline-none transition"
+                  ></textarea>
+                </div>
+                <div class="md:col-span-2">
+                  <button
+                    type="submit"
+                    class="w-full bg-green-700 text-white font-bold py-4 rounded-lg hover:bg-green-800 transition shadow-lg"
+                  >
+                    Send Message <i class="fas fa-paper-plane ml-2"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="h-96 bg-gray-200 relative">
+      <!-- Replace the src with an actual Google Maps embed link if available -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127024.123456789!2d7.500000!3d5.500000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1042dc0000000000%3A0x0!2zNcKwMzAnMDAuMCJOIDfCsDMwJzAwLjAiRQ!5e0!3m2!1sen!2sng!4v1234567890"
+        class="absolute inset-0 w-full h-full grayscale border-0"
+        allowfullscreen=""
+        loading="lazy"
+      >
+      </iframe>
+      <div class="absolute inset-0 bg-green-900/10 pointer-events-none"></div>
+    </section>
+
+    <!-- Departmental Directory -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+          Departmental Directory
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Health Department</h4>
+            <p class="text-sm text-gray-600">health@ikwuanolga.ab.gov.ng</p>
+          </div>
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Agriculture & Rural Dev.</h4>
+            <p class="text-sm text-gray-600">agric@ikwuanolga.ab.gov.ng</p>
+          </div>
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Education Office</h4>
+            <p class="text-sm text-gray-600">education@ikwuanolga.ab.gov.ng</p>
+          </div>
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Works & Transport</h4>
+            <p class="text-sm text-gray-600">works@ikwuanolga.ab.gov.ng</p>
+          </div>
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Revenue Office</h4>
+            <p class="text-sm text-gray-600">revenue@ikwuanolga.ab.gov.ng</p>
+          </div>
+          <div class="p-6 border rounded-lg hover:bg-green-50 transition">
+            <h4 class="font-bold text-green-700">Press Unit</h4>
+            <p class="text-sm text-gray-600">media@ikwuanolga.ab.gov.ng</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div
+              class="bg-white rounded-2xl p-1 flex items-center justify-between mb-6 shadow-lg inline-flex border border-gray-200"
+            >
+              <!-- Abia State Crest (Left) -->
+              <img
+                src="images/abia-logo-removebg-preview.png"
+                alt="Abia State Logo"
+                class="h-12 w-auto"
+              />
+
+              <!-- Text Section (Center) -->
+              <div class="mx-4 leading-none">
+                <p class="text-black font-bold text-lg uppercase">
+                  Abia State
+                </p>
+                <p class="text-black font-bold text-lg uppercase">
+                  Government
+                </p>
+              </div>
+
+              <!-- Local Government Logo (Right) -->
+              <img
+                src="images/ChatGPT_Image_Jan_9__2026__01_59_54_PM-removebg-preview.png"
+                alt="Ikwuano LGA Logo"
+                class="h-14 w-auto"
+              />
+            </div>
+            <h3 class="text-xl font-bold mb-2">Ikwuano LGA</h3>
+            <p class="text-gray-400 mb-4">
+              Empowering the people for sustainable development.
+            </p>
+            <p class="text-sm text-gray-500">
+              Proudly part of Abia State Government
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="invest.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Invest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="sectors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Sectors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="projects.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="past-mayors.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Past Chairmen / Mayors</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://abiastate.gov.ng/"
+                  class="text-gray-400 hover:text-white transition"
+                  >Abia State Government Website</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contact</h4>
+            <ul class="space-y-3 text-gray-400">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1"></i>
+                <span
+                  >Ebem Ikwuano, P.M.B. 505 Ohafia, Abia State, Nigeria</span
+                >
+              </li>
+              <li>
+                <span class="font-semibold text-white">Office Hours:</span
+                ><br />
+                Mon - Fri: 9.00 am. - 5.00 pm
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>
+            © 2025 Ikwuano LGA. All Rights Reserved. | Abia State Government
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileMenuBtn.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+          const icon = mobileMenuBtn.querySelector("i");
+          icon.classList.toggle("fa-bars");
+          icon.classList.toggle("fa-times");
+        });
+      });
+    </script>
+  </body>
+</html>
